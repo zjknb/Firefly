@@ -56,10 +56,6 @@ export const siteConfig: SiteConfig = {
 
 	// 站点关键词
 	keywords: [
-		"Firefly",
-		"Fuwari",
-		"Astro",
-		"ACGN",
 		"博客",
 		"技术博客",
 		"静态博客",
