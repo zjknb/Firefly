@@ -181,7 +181,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 层级，确保壁纸在背景层
 		zIndex: -1,
 		// 壁纸透明度
-		opacity: 1.0,
+		opacity: 0.6,
 		// 背景模糊度
 		blur: 0,
 		// 卡片透明度，0-1之间，值越小越透明
